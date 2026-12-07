@@ -42,6 +42,4 @@ keyVault:
   identityClientId: 996b1825-8209-4d9c-8d98-571436fb8064
   firebaseSecretName: firebase-sa
 
-# Tracing agent (OpenTelemetry Java). Instrumentation CR: fitnest-production/ratatouille
-podAnnotations:
-  instrumentation.opentelemetry.io/inject-java: ratatouille
+podAnnotations: {}
