@@ -12,7 +12,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/notifications-backend
-  tag: production-1723ed5
+  tag: production-b1ab053
 networkPolicy:
   allowedServices:
     - user-backend
@@ -41,5 +41,4 @@ keyVault:
   tenantId: 47e0c278-4435-4f2d-b6af-a07e7170c640
   identityClientId: 996b1825-8209-4d9c-8d98-571436fb8064
   firebaseSecretName: firebase-sa
-
 podAnnotations: {}
