@@ -12,7 +12,7 @@ image:
     - name: ghcr-secret
   pullPolicy: IfNotPresent
   repository: ghcr.io/fitnest-code/notifications-backend
-  tag: development-2f2f60b
+  tag: development-08fbc25
 networkPolicy:
   allowedServices:
     - user-backend
